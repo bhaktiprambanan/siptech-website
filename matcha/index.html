@@ -26,6 +26,13 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .foto{background-image:url(/matcha/aset/lapangan.webp);background-size:cover;background-position:62% 50%}
 .cahaya{background:radial-gradient(38rem 30rem at 84% 24%,rgba(156,204,46,.5),transparent 70%),radial-gradient(44rem 34rem at 10% 88%,rgba(47,138,90,.75),transparent 70%)}
 .cahaya-terang{background:radial-gradient(36rem 28rem at 90% 14%,rgba(220,242,126,.85),transparent 70%),radial-gradient(40rem 32rem at 4% 90%,rgba(169,207,154,.7),transparent 70%)}
+.holo{text-shadow:0 1px 10px rgba(5,14,9,.7);--x:30%;--y:20%;--rx:0deg;--ry:0deg;position:relative;isolation:isolate;overflow:hidden;border-radius:30px;border:1px solid rgba(255,255,255,.6);background:linear-gradient(150deg,rgba(47,138,90,.6),rgba(12,34,25,.8) 44%,rgba(120,168,40,.5));-webkit-backdrop-filter:blur(22px) saturate(170%);backdrop-filter:blur(22px) saturate(170%);box-shadow:inset 0 1px 0 rgba(255,255,255,.75),inset 0 0 34px rgba(220,242,126,.2),0 30px 70px rgba(5,14,9,.55),0 0 70px rgba(156,204,46,.34);transform:perspective(900px) rotateX(var(--rx)) rotateY(var(--ry)) rotate(2deg);transition:transform .3s ease-out}
+.holo::before{content:"";position:absolute;inset:0;z-index:-1;background:repeating-linear-gradient(118deg,transparent 0 5%,rgba(220,242,126,.5) 9%,rgba(143,227,184,.55) 13%,rgba(255,255,255,.6) 16%,rgba(84,190,140,.45) 20%,transparent 27% 34%);background-size:230% 230%;background-position:var(--x) var(--y);mix-blend-mode:overlay;animation:kilau 8s ease-in-out infinite alternate}
+.holo::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at var(--x) var(--y),rgba(255,255,255,.34),transparent 40%),repeating-linear-gradient(0deg,rgba(255,255,255,.055) 0 1px,transparent 1px 4px);mix-blend-mode:screen}
+.holo:hover::before{animation-play-state:paused}
+.holo-teks{text-shadow:none;background:linear-gradient(105deg,#dcf27e 10%,#ffffff 42%,#a5ecc7 62%,#dcf27e 88%);-webkit-background-clip:text;background-clip:text;color:transparent}
+@keyframes kilau{from{background-position:0% 10%}to{background-position:100% 90%}}
+@media(prefers-reduced-motion:reduce){.holo::before{animation:none}.holo{transition:none}}
 </style>
 </head>
 <body>
@@ -83,13 +90,13 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 </div>
 <button type="button" data-do="reset" style="min-height: 44px; padding: 0 18px; border: 1px solid rgba(255,255,255,.5); border-radius: 999px; background: transparent; color: #ffffff; font-family: inherit; font-size: 15px; font-weight: 600; cursor: pointer">Mulai dari nol</button>
 </div>
-<div style="flex: 0 0 232px; margin: 0 auto; box-sizing: border-box; height: 404px; padding: 20px 18px; border-radius: 24px; border: 1px solid rgba(255,255,255,.4); background: linear-gradient(160deg, #2f7354, #102e24 55%, #071813); box-shadow: 0 24px 60px rgba(5,14,9,.5); display: flex; flex-direction: column; transform: rotate(3deg)">
-<img src="/matcha/aset/word.webp" alt="Matcha" style="width: 92px; height: auto">
-<div style="margin-top: 22px; font-size: 13px; color: #dbe6de">Hasil pertandingan</div>
-<div style="font-size: 27px; font-weight: 600; line-height: 1.15; letter-spacing: -0.03em; color: #dcf27e"><span data-v="kartu">Tim kamu unggul</span></div>
-<div style="margin: auto 0; display: flex; align-items: center; justify-content: center; gap: 12px; font-size: 62px; font-weight: 600; line-height: 1; letter-spacing: -0.05em; font-variant-numeric: tabular-nums"><span style="color: #dcf27e"><span data-v="a">13</span></span><span style="font-size: 26px">:</span><span><span data-v="b">9</span></span></div>
-<div style="display: flex; justify-content: space-between; font-size: 13px; font-weight: 600"><span>Tim kamu</span><span>Tim lawan</span></div>
-<div style="margin-top: 14px; padding-top: 12px; border-top: 2px solid #dcf27e; font-size: 13px">Padel, Americano</div>
+<div class="holo" style="flex: 0 0 256px; box-sizing: border-box; height: 430px; margin: 0 auto; padding: 24px 22px; display: flex; flex-direction: column; color: #ffffff">
+<svg aria-hidden="true" viewBox="0 0 256 430" style="position: absolute; inset: 0; width: 100%; height: 100%" fill="none" stroke="#ffffff"><g stroke-opacity="0.26"><path d="M60 146H196L238 332H18ZM47 204H209M30 280H226M128 204V280"></path></g><path stroke="#dcf27e" stroke-opacity="0.8" stroke-width="1.5" d="M38 240H218"></path><path stroke-opacity="0.75" stroke-width="1.5" d="M12 34V24A12 12 0 0 1 24 12H34M222 12H232A12 12 0 0 1 244 24V34M244 396V406A12 12 0 0 1 232 418H222M34 418H24A12 12 0 0 1 12 406V396"></path></svg>
+<div style="position: relative; display: flex; align-items: center; justify-content: space-between"><img src="/matcha/aset/word.webp" alt="Matcha" style="width: 96px; height: auto"><span style="padding: 3px 10px; border: 1px solid rgba(255,255,255,.55); border-radius: 999px; background: rgba(12,34,25,.45); font-size: 12px; font-weight: 600">Padel</span></div>
+<div style="position: relative; margin-top: 22px; font-size: 13px">Hasil pertandingan</div>
+<div style="position: relative; font-size: 25px; font-weight: 600; line-height: 1.15; letter-spacing: -0.03em; color: #dcf27e"><span data-v="kartu">Tim kamu unggul</span></div>
+<div style="position: relative; margin: auto 0; display: flex; align-items: center; justify-content: center; gap: 8px; font-size: 68px; font-weight: 700; line-height: 1.1; letter-spacing: -0.06em; font-variant-numeric: tabular-nums; filter: drop-shadow(0 4px 14px rgba(5,14,9,.75))"><span class="holo-teks" style="padding-right: 5px"><span data-v="a">13</span></span><span style="font-size: 30px; font-weight: 500">:</span><span class="holo-teks" style="padding-right: 5px"><span data-v="b">9</span></span></div>
+<div style="position: relative; box-sizing: border-box; padding: 11px 14px; border: 1px solid rgba(255,255,255,.38); border-radius: 16px; background: rgba(10,28,20,.58); font-size: 13px"><div style="display: flex; justify-content: space-between; font-weight: 600"><span>Tim kamu</span><span>Tim lawan</span></div><div style="margin-top: 3px; text-align: center">Americano, 24 poin</div></div>
 </div></div></div>
 </section>
 <section style="position: relative; overflow: hidden; background: #f6f8f1; color: #14291f">
@@ -126,7 +133,12 @@ set('status',n>0?'Sisa '+n+' poin':a===b?'Selesai, seri':a>b?'Selesai, tim kamu 
 set('kartu',n>0?(a===b?'Masih imbang':a>b?'Tim kamu unggul':'Kejar terus'):a===b?'Seri':a>b?'Tim kamu menang':'Main lagi, yuk')}
 document.querySelector('[data-do="addA"]').onclick=function(){if(s.a+s.b<24){s.a++;draw()}};
 document.querySelector('[data-do="addB"]').onclick=function(){if(s.a+s.b<24){s.b++;draw()}};
-document.querySelector('[data-do="reset"]').onclick=function(){s={a:0,b:0};draw()};draw()})();
+document.querySelector('[data-do="reset"]').onclick=function(){s={a:0,b:0};draw()};draw();
+var k=document.querySelector('.holo'),diam=matchMedia('(prefers-reduced-motion: reduce)');
+k.onpointermove=function(e){var r=k.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
+k.style.setProperty('--x',x*100+'%');k.style.setProperty('--y',y*100+'%');
+if(!diam.matches){k.style.setProperty('--ry',(x-.5)*18+'deg');k.style.setProperty('--rx',(.5-y)*14+'deg')}};
+k.onpointerleave=function(){k.style.setProperty('--rx','0deg');k.style.setProperty('--ry','0deg')}})();
 </script>
 </body>
 </html>
