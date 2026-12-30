@@ -233,7 +233,9 @@ h1 .b{background:linear-gradient(90deg,var(--ink) 0 30%,var(--cy) 42%,var(--pk) 
 /* ---------- Pergantian mode ---------- */
 ::view-transition-old(root),::view-transition-new(root){animation:none;mix-blend-mode:normal}
 @media(max-width:699px){.lang{border:0;padding:0}.lang [aria-pressed=true]{display:none}.lang button{border:1px solid var(--gb);color:var(--ink)}#mode{width:36px;height:36px}.jam{min-height:38px;padding:2px 12px}.jam .w{font-size:15px;line-height:19px;height:19px}.jam .w b{width:10.500px;height:19px}.jam .w b i{line-height:19px}.jam .w s{width:5px;line-height:17px}.jam small{font-size:12px}header{gap:5px}.cw{margin-bottom:12px}.vis{height:56px;border-radius:11px}.srv>div{padding:8px 8px 11px}.team figure::after{left:10%;right:10%;top:11px}.cl.pita{margin-inline:-16px;gap:4px}.cl.pita li{padding-right:7px}}
-@media(max-width:374px){.brand span{display:none}}
+.prd article>.btn{white-space:normal;line-height:1.25}
+@media(max-width:699px){.prd article:not(.feat)>.btn .nm{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.prd article:nth-last-child(2):nth-child(odd){grid-column:1/-1;grid-template-columns:44% 1fr;grid-template-rows:auto 1fr auto;column-gap:12px}.prd article:nth-last-child(2):nth-child(odd) .pic{grid-row:1/-1;margin:0}.prd article:nth-last-child(2):nth-child(odd) h3{margin-top:6px}.dock a{font-size:clamp(10.5px,2.95vw,12px);letter-spacing:-.015em}.srv .vis~.ic{display:none}.srv>div:has(.vis){grid-template-columns:minmax(0,1fr);gap:7px;text-align:center}.srv h3{overflow-wrap:anywhere}.brand{font-size:12.5px}.brand,.dock,header{-webkit-text-size-adjust:100%;text-size-adjust:100%}}
+@media(max-width:374px){.brand span{display:none}}@media(min-width:900px) and (max-width:1120px){.srv>div{padding:20px 16px}.srv h3{font-size:16.5px}}
 </style>
 <script>{
 const $=i=>document.getElementById(i),R=document.documentElement,calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
@@ -290,7 +292,7 @@ const lang=l=>{L=l;R.lang=l?'en':'id';$('lid').ariaPressed=String(!l);$('len').a
  els.forEach(e=>{e._a=(e._a||0)+1;e.textContent=l?EN[e.dataset.i]:ID[e.dataset.i]});
  $('vals').innerHTML=VALS.map(([k,h,p])=>`<div>${ico(k)}<div><h3>${t(h)}</h3><p class="mut">${t(p)}</p></div></div>`).join('');
  $('srv').innerHTML=SRV.map(([k,h])=>`<div class="gl">${ico(k)}<h3>${t(h)}</h3></div>`).join('');
- $('prd').innerHTML=PRD.map(([c,im,h,p,url])=>`<article class="gl${c=='m'?' feat':''}"><div class="pic ${c}">${im.map((s,i)=>`<img src="a/${s}.webp" alt="${i?'':t(h)}"${im[1]?' style="max-width:46%"':''}>`).join('')}</div><h3>${t(h).replace('.com','<wbr>.com')}</h3><p>${t(p)}</p>${url?`<a class="btn p" href="${url}">${t(['Lihat','Explore'])+' '+(im[0]=='siko'?'SIKO':t(h).replace('.com',''))}<svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>`:''}</article>`).join('');
+ $('prd').innerHTML=PRD.map(([c,im,h,p,url])=>`<article class="gl${c=='m'?' feat':''}"><div class="pic ${c}">${im.map((s,i)=>`<img src="a/${s}.webp" alt="${i?'':t(h)}"${im[1]?' style="max-width:46%"':''}>`).join('')}</div><h3>${t(h).replace('.com','<wbr>.com')}</h3><p>${t(p)}</p>${url?`<a class="btn p" href="${url}"><span>${t(['Lihat','Explore'])}<span class="nm"> ${im[0]=='siko'?'SIKO':t(h).replace('.com','')}</span></span><svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>`:''}</article>`).join('');
  tech();chat();hias()};
 $('lid').onclick=()=>{lang(0);put('sip-lang','id')};$('len').onclick=()=>{lang(1);put('sip-lang','en')};
 $('tabs').onclick=e=>{const b=e.target.closest('button');if(!b)return;cat=+b.dataset.c;const x=$('tabs').scrollLeft;tech();$('tabs').scrollLeft=x;cat<0&&!calm?bola():[...document.querySelectorAll('#tech figure')].forEach((f,i)=>gerak(f,[{opacity:0,transform:'translateY(24px) scale(.6)'},{opacity:1,transform:'none'}],{delay:i*35,duration:600}));$('tabs').children[cat+1].focus({preventScroll:true})};
