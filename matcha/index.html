@@ -33,7 +33,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .holo-teks{text-shadow:none;background:linear-gradient(105deg,#dcf27e 10%,#ffffff 42%,#a5ecc7 62%,#dcf27e 88%);-webkit-background-clip:text;background-clip:text;color:transparent}
 @keyframes kilau{from{background-position:0% 10%}to{background-position:100% 90%}}
 @media(prefers-reduced-motion:reduce){.holo::before{animation:none}.holo{transition:none}}
-.sosmed{display:flex;align-items:center;gap:14px;flex:1 1 236px;min-width:0;box-sizing:border-box;padding:14px 16px;border-radius:20px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.08);color:#fff;text-decoration:none;line-height:1.35;transition:background .2s,border-color .2s}
+.sosmed{display:flex;align-items:center;gap:14px;flex:1 1 100%;min-width:0;box-sizing:border-box;padding:14px 16px;border-radius:20px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.08);color:#fff;text-decoration:none;line-height:1.35;transition:background .2s,border-color .2s}
+@media(min-width:640px){.sosmed{flex-basis:calc(50% - 6px)}}
+@media(min-width:1200px){.sosmed{flex-basis:calc(25% - 9px)}}
 .sosmed:hover{background:rgba(220,242,126,.16);border-color:rgba(220,242,126,.7)}
 .sosmed .lg{flex:none;display:grid;place-items:center;width:46px;height:46px;border-radius:14px;background:#dcf27e;color:#14291f}
 .sosmed small{display:block;font-size:13px;color:#dbe6de}
