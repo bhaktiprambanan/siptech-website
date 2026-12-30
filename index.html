@@ -195,10 +195,10 @@ header{top:8px;left:10px;right:10px;padding:4px 5px 4px 8px;gap:6px}.brand img{w
 </style>
 <style>
 /* ---------- Jam realtime ---------- */
-@property --dt{syntax:"<angle>";inherits:false;initial-value:0deg}@property --an{syntax:"<angle>";inherits:false;initial-value:0deg}
+@property --dt{syntax:"<angle>";inherits:true;initial-value:0deg}@property --an{syntax:"<angle>";inherits:false;initial-value:0deg}
 .jam{position:relative;flex:none;display:grid;justify-items:end;align-content:center;min-height:44px;padding:3px 15px;border-radius:99px;background:linear-gradient(145deg,var(--g1),var(--g2));line-height:1.15;font-family:Montserrat,sans-serif;white-space:nowrap}
-.jam::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1.5px;background:conic-gradient(from 0deg,var(--cy),var(--pk) calc(var(--dt)*.6),var(--acc) var(--dt),var(--gb) 0);-webkit-mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);transition:--dt .9s linear}
-.jam .w{display:flex;align-items:center;font-weight:600;font-size:17px;height:1.25em;overflow:hidden}.jam .w b{display:block;width:.66em;height:1.25em;font-weight:inherit;overflow:hidden}.jam .w b i{display:block;font-style:normal;text-align:center;line-height:1.25em;transition:transform .5s cubic-bezier(.3,1.35,.5,1)}.jam .w s{text-decoration:none;width:.34em;text-align:center;animation:kedip 1s steps(2,jump-none) infinite}.jam .w .d{color:var(--acc)}.jam small{font-size:12.5px;font-weight:500;color:var(--mut)}@keyframes kedip{to{opacity:.25}}
+.jam::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1.5px;background:conic-gradient(from 0deg,var(--cy),var(--pk) calc(var(--dt)*.6),var(--acc) var(--dt),var(--gb) 0);-webkit-mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0)}
+.jam{transition:--dt .9s linear;-webkit-text-size-adjust:none;text-size-adjust:none}.jam .w{display:flex;align-items:center;font-weight:600;font-size:17px;line-height:22px;height:22px}.jam .w b{position:relative;display:block;width:11.500px;height:22px;font-weight:inherit;overflow:hidden}.jam .w b i{position:absolute;inset:0;display:block;font-style:normal;text-align:center;line-height:22px}.jam .w s{text-decoration:none;width:6px;line-height:20px;text-align:center;animation:kedip 1s steps(2,jump-none) infinite}.jam .w .d{color:var(--acc)}.jam small{display:block;line-height:15px;font-size:12.5px;font-weight:500;color:var(--mut)}@keyframes kedip{to{opacity:.25}}
 @media(min-width:900px) and (max-width:1160px){.dock a{padding:12px 10px}.jam small{display:none}.jam{padding-inline:12px}}
 #maju{position:fixed;z-index:21;left:0;top:0;right:0;height:3px;transform-origin:0 0;transform:scaleX(0);background:linear-gradient(90deg,var(--cy),var(--pk),var(--t2));pointer-events:none}
 /* ---------- Pembuka ---------- */
@@ -232,7 +232,7 @@ h1 .b{background:linear-gradient(90deg,var(--ink) 0 30%,var(--cy) 42%,var(--pk) 
 .team figure::after{content:"";position:absolute;left:5%;right:5%;top:22px;aspect-ratio:1;border-radius:50%;padding:2px;background:conic-gradient(from var(--an),transparent 40%,var(--cy) 62%,var(--pk) 80%,var(--acc) 96%,transparent);-webkit-mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);animation:ptr 6s linear infinite}.team figure+figure::after{animation-direction:reverse}.team img{z-index:1}.team figcaption{z-index:2}
 /* ---------- Pergantian mode ---------- */
 ::view-transition-old(root),::view-transition-new(root){animation:none;mix-blend-mode:normal}
-@media(max-width:699px){.lang{border:0;padding:0}.lang [aria-pressed=true]{display:none}.lang button{border:1px solid var(--gb);color:var(--ink)}#mode{width:36px;height:36px}.jam{min-height:38px;padding:2px 12px}.jam .w{font-size:15px}.jam small{font-size:12px}header{gap:5px}.cw{margin-bottom:12px}.vis{height:56px;border-radius:11px}.srv>div{padding:8px 8px 11px}.team figure::after{left:10%;right:10%;top:11px}.cl.pita{margin-inline:-16px;gap:4px}.cl.pita li{padding-right:7px}}
+@media(max-width:699px){.lang{border:0;padding:0}.lang [aria-pressed=true]{display:none}.lang button{border:1px solid var(--gb);color:var(--ink)}#mode{width:36px;height:36px}.jam{min-height:38px;padding:2px 12px}.jam .w{font-size:15px;line-height:19px;height:19px}.jam .w b{width:10.500px;height:19px}.jam .w b i{line-height:19px}.jam .w s{width:5px;line-height:17px}.jam small{font-size:12px}header{gap:5px}.cw{margin-bottom:12px}.vis{height:56px;border-radius:11px}.srv>div{padding:8px 8px 11px}.team figure::after{left:10%;right:10%;top:11px}.cl.pita{margin-inline:-16px;gap:4px}.cl.pita li{padding-right:7px}}
 @media(max-width:374px){.brand span{display:none}}
 </style>
 <script>{
@@ -324,9 +324,10 @@ stage('wave',(g,w,h,n,li)=>{const wz=$('wave').getBoundingClientRect(),wx=ptr.gx
  for(let i=0;i<=N;i++)for(let j=0;j<=M;j++){const p=pt(i,j);j?g.lineTo(p[0],p[1]):g.moveTo(p[0],p[1])}g.stroke()});
 // ---------- Jam realtime (WIB) ----------
 const jw=$('jw'),fmt=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Jakarta',hour:'2-digit',minute:'2-digit',second:'2-digit',hourCycle:'h23'});
-jw.innerHTML='00:00:00'.split('').map((c,i)=>c==':'?'<s>:</s>':`<b class="${i>5?'d':''}"><i>${'01234567890'.split('').join('<br>')}</i></b>`).join('');
-const dg=[...jw.querySelectorAll('i')].map(e=>({e,n:-1}));let jmt='';
-const tik=()=>{const d=new Date(),s=fmt.format(d),a=s.replace(/\D/g,'');dg.forEach((g,i)=>{const n=+a[i];if(n==g.n)return;const mundur=n<g.n&&n==0;if(mundur&&!calm){g.e.style.transform='translateY(-12.500em)';setTimeout(()=>{g.e.style.transition='none';g.e.style.transform='none';g.e.offsetHeight;g.e.style.transition=''},560)}else g.e.style.transform=`translateY(${-n*1.25}em)`;g.n=n});
+jw.innerHTML='00:00:00'.split('').map((c,i)=>c==':'?'<s>:</s>':`<b class="${i>5?'d':''}"><i></i></b>`).join('');
+// Tiap kotak hanya berisi satu angka; angka lama dibuang setelah bergeser keluar.
+const dg=[...jw.querySelectorAll('b')].map(e=>({e,n:-1}));let jmt='';
+const tik=()=>{const d=new Date(),s=fmt.format(d),a=s.replace(/\D/g,'');dg.forEach((g,i)=>{const n=+a[i];if(n==g.n)return;const l=g.e.lastElementChild,b=document.createElement('i');b.textContent=n;[...g.e.children].forEach(x=>x!=l&&x.remove());if(g.n<0||calm||document.hidden)g.e.replaceChildren(b);else{g.e.append(b);const o={duration:420,easing:'cubic-bezier(.3,1.2,.5,1)',fill:'both'};b.animate([{transform:'translateY(100%)'},{transform:'none'}],o);l.animate([{transform:'none'},{transform:'translateY(-100%)'}],o);setTimeout(()=>l.remove(),440)}g.n=n});
  $('jam').style.setProperty('--dt',(+a.slice(4)+1)*6+'deg');if(s.slice(0,5)+L!=jmt){jmt=s.slice(0,5)+L;const o={timeZone:'Asia/Jakarta'},b=L?'en-GB':'id-ID',kc=innerWidth<700;$('jt').textContent=d.toLocaleDateString(b,{...o,weekday:'short',day:'numeric',month:'short',...(kc?{}:{year:'numeric'})})+(kc?'':' WIB');$('jam').setAttribute('aria-label',s.slice(0,5)+' WIB, '+d.toLocaleDateString(b,{...o,weekday:'long',day:'numeric',month:'long',year:'numeric'}))}
  setTimeout(tik,1005-Date.now()%1000)};tik();
 // ---------- Alat gerak ----------
