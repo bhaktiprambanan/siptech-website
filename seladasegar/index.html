@@ -53,8 +53,18 @@ h1{font-size:clamp(24px,7.3vw,48px);line-height:1.1}.hero p{max-width:32em;margi
 .no{grid-column:1/-1;text-align:center;padding:34px 10px;color:var(--mut)}@media(min-width:900px){.pd{grid-template-columns:repeat(5,1fr);gap:16px}.ph{height:150px}.ph svg{width:120px;height:120px}.kt{width:104px;font-size:15px}.kt span{width:84px;height:84px}}
 </style>
 <section class="w" id="belanja" style="padding-bottom:10px"><div class="sr" id="kat" role="group" aria-label="Kategori"></div>
+<div class="bn" id="bn"><img src="a/segar1.webp" alt="Paprika merah, kembang kol, dan cabai segar di peti kayu pasar" width="736" height="560"><div><h2>Sayurannya<br>segar semua</h2><p>Belanja di sini, tinggal pilih dari rumah.</p></div></div>
 <div class="bar"><h2 id="jdl">Semua produk</h2><select id="urut" aria-label="Urutkan"><option value="">Urutkan</option><option value="m">Termurah</option><option value="h">Termahal</option><option value="a">Nama A–Z</option></select></div>
 <p class="ct">Harga di bawah masih contoh. Harga hari ini kami konfirmasi lewat WhatsApp.</p><div class="pd" id="pd"></div><button class="b all" id="semua" hidden></button></section>
+<style>
+.bn{position:relative;overflow:hidden;margin-top:14px;min-height:158px;border-radius:22px;display:grid;align-items:center;background:linear-gradient(120deg,#c5ea9f,#8cc562);color:#102f1a;border:1px solid var(--kb);box-shadow:0 14px 26px -18px var(--by)}.bn[hidden]{display:none}
+.bn img{position:absolute;right:0;top:0;width:58%;height:100%;object-fit:cover;object-position:50% 50%;-webkit-mask:linear-gradient(90deg,transparent 4%,#000 46%);mask:linear-gradient(90deg,transparent 4%,#000 46%)}
+.bn div{position:relative;width:52%;padding:14px 0 14px 16px}.bn h2{font-size:clamp(20px,5.6vw,34px)}.bn p{font-size:15px;line-height:1.4;margin-top:5px;max-width:8.6em}
+.sf{display:grid;border-radius:24px;overflow:hidden;position:relative;border:1px solid var(--kb);box-shadow:0 16px 30px -20px var(--by)}.sf img{display:block;width:100%;height:385px;object-fit:cover;object-position:50% 0}
+.sf div{position:absolute;left:10px;right:10px;bottom:10px;padding:14px 16px 15px;border-radius:18px;background:rgba(248,255,240,.8);border:1px solid rgba(255,255,255,.9);color:#143620;-webkit-backdrop-filter:blur(14px) saturate(1.4);backdrop-filter:blur(14px) saturate(1.4)}.sf p{font-size:15.5px;line-height:1.45;margin:5px 0 11px}.sf .b{background:linear-gradient(180deg,#2b7a45,#1c5c32);color:#fff}
+@media(min-width:760px){.bn{min-height:230px;margin-top:18px}.bn img{width:56%;object-position:50% 46%}.bn div{width:44%;padding-left:34px}.bn p{font-size:17px;max-width:22em}.sf{grid-template-columns:1fr 1.1fr;align-items:center;background:linear-gradient(120deg,#c5ea9f,#8cc562)}.sf img{order:2;height:400px}.sf div{position:static;background:none;border:0;-webkit-backdrop-filter:none;backdrop-filter:none;padding:30px 34px}.sf p{font-size:17px;max-width:26em;margin:8px 0 16px}}
+</style>
+<section class="w"><div class="sf"><img src="a/segar2.webp" alt="Aneka sayuran segar tersusun rapi: tomat, terong, wortel, jagung, brokoli, dan cabai" width="736" height="720" loading="lazy"><div><h2>Segarnya kelihatan dari warnanya</h2><p>Wortel, tomat, brokoli, sampai cabai. Mau sayur apa hari ini?</p><a class="b" href="#belanja" data-k="sayur">Lihat semua sayuran</a></div></div></section>
 
 <style>
 #masak{background:#ffb468;background:linear-gradient(160deg,#ffc07a,#ff9433);color:#3a1c00;margin-top:18px}.ms{flex:0 0 min(78vw,284px);scroll-snap-align:start;background:#fffaf2;border-radius:20px;padding:14px;display:grid;gap:9px;align-content:space-between}.ms h3{font-size:18px}.ms p{font-size:15px;color:#7a5230;line-height:1.4}.is{display:flex;gap:5px}.is span{width:44px;height:44px;padding:5px;border-radius:13px;background:#eef7e6}.ms .b{background:#1f6637;color:#fff;width:100%}#masak .sr{margin-top:14px}
@@ -121,7 +131,7 @@ let kat='',buka=false;
 const E=['selada','tomat','ayam','jeruk','cabai','telur','bayam','ikan','pisang','bamer','wortel','tempe','beras','brokoli','sapi'];
 const qty=k=>cart[k]?`<div class="qt"><button data-m="${k}" aria-label="Kurangi ${B[k][1]}">${min}</button><b>${cart[k]}</b><button data-p="${k}" aria-label="Tambah ${B[k][1]}">${plus}</button></div>`:`<button class="ad" data-p="${k}" aria-label="Tambah ${B[k][1]} ke keranjang">${plus}</button>`;
 const list=()=>{const q=$('cari').value.trim().toLowerCase(),u=$('urut').value;let a=P.filter(p=>(!kat||q||p[2]==kat)&&(!q||(p[1]+' '+(p[5]||'')+' '+K.find(k=>k[0]==p[2])[1]).toLowerCase().includes(q)));
- const awal=!kat&&!q;if(awal&&!u)a=[...E.map(k=>B[k]),...a.filter(p=>!E.includes(p[0]))];
+ const awal=!kat&&!q;$('bn').hidden=!awal;if(awal&&!u)a=[...E.map(k=>B[k]),...a.filter(p=>!E.includes(p[0]))];
  if(u)a=[...a].sort((x,y)=>u=='m'?x[4]-y[4]:u=='h'?y[4]-x[4]:x[1].localeCompare(y[1],'id'));
  $('jdl').textContent=q?'Hasil pencarian':kat?K.find(k=>k[0]==kat)[1]:'Semua produk';
  const lbr=innerWidth<900?12:15,cut=awal&&!buka;$('semua').hidden=!cut;$('semua').textContent=`Tampilkan semua ${P.length} produk`;if(cut)a=a.slice(0,lbr);
