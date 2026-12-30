@@ -109,6 +109,9 @@ h1{font-size:clamp(44px,12.500vw,84px);font-weight:700;letter-spacing:-.02em}
 .pic{height:clamp(140px,40vw,190px);border-radius:17px;display:flex;gap:8px;align-items:center;justify-content:center;margin-bottom:6px;padding:14px;background:radial-gradient(70% 70% at 90% 10%,#d98cc4,transparent),radial-gradient(80% 80% at 5% 95%,#8be4f2,transparent),#5b87a8;box-shadow:inset 0 0 0 1px rgba(255,255,255,.35),inset 0 2px 8px rgba(255,255,255,.45)}
 .pic img{max-height:100%;object-fit:contain;border-radius:14px}.pic.r img{border-radius:0;filter:drop-shadow(0 10px 8px rgba(0,0,0,.35))}.pic.w img{background:#fff;padding:12px}
 .prd h3{font-size:clamp(16px,4.400vw,20px);padding-inline:5px;overflow-wrap:anywhere}.prd p{font-size:14px;line-height:1.5;color:var(--mut);padding-inline:5px}
+.prd .feat{order:-1;grid-column:1/-1}.pic.m{height:auto;padding:0;background:#17402a;overflow:hidden}.pic.m img{width:100%;height:auto;max-height:none}
+.feat h3{font-size:clamp(24px,6.5vw,36px)}.feat p{font-size:16px}.feat .btn{margin:10px 5px 0}
+@media(min-width:700px){.prd .feat{grid-template-columns:minmax(0,410px) 1fr;grid-template-rows:1fr auto auto 1fr;column-gap:34px;padding:12px}.feat .pic{grid-row:1/-1;margin:0}.feat h3{grid-row:2;align-self:end}.feat p{grid-row:3}.feat .btn{grid-row:4;justify-self:start;align-self:start}.prd .feat p{font-size:17px}}
 @media(min-width:900px){.prd{grid-template-columns:repeat(4,1fr);gap:18px}.prd p{font-size:15px}}
 </style>
 <section id="produk"><h2 class="pill"><span data-i="h4">Produk Kami</span></h2><div class="prd" id="prd"></div></section>
@@ -192,7 +195,8 @@ const PRD=[['r',['siko'],['Sistem Koperasi','Cooperative System'],['SIKO, core s
 ['',['p-mbank'],['Mobile Banking'],['Aplikasi perbankan di ponsel nasabah.','Banking on the customer’s own phone.']],
 ['w',['p-selada'],['seladasegar.com'],['Marketplace sayuran.','A marketplace for vegetables.']],
 ['',['p-cashless'],['Cashless VA'],['Pembayaran nontunai dengan virtual account bank bjb syariah.','Cashless payments with bank bjb syariah virtual accounts.']],
-['r',['spay1','spay2'],['S-PAY'],['Terminal pembayaran genggam dengan layar sentuh.','A handheld payment terminal with a touch screen.']]];
+['r',['spay1','spay2'],['S-PAY'],['Terminal pembayaran genggam dengan layar sentuh.','A handheld payment terminal with a touch screen.']],
+['m',['p-matcha'],['Matcha'],['Media sosial untuk olahraga raket: padel, tenis, bulu tangkis, dan pickleball. Catat skor pertandingan, naikkan level, bagikan kartu hasil, dan temukan teman main serta komunitas.','Social media for racket sports: padel, tennis, badminton and pickleball. Log match scores, level up, share result cards, and find playing partners and communities.'],'https://siptech.web.id/matcha']];
 const TECH=[[['Pengembangan Mobile','Mobile Development'],'android:Android ios:iOS',2],[['Framework Mobile','Mobile Framework'],'react:React_Native android:Android swift:Swift flutter:Flutter ionic:Ionic',4],
 [['Framework Web','Web Framework'],'express:Express hibernate:Hibernate node:Node.js angular:Angular aspnet:ASP.NET net:.NET laravel:Laravel codeigniter:CodeIgniter spring:Spring',6],
 [['Bahasa Pemrograman','Programming Language'],'python:Python php:PHP ts:TypeScript java:Java csharp:C# js:JavaScript go:Go rust:Rust',6],
@@ -213,7 +217,7 @@ const lang=l=>{L=l;R.lang=l?'en':'id';$('lid').ariaPressed=String(!l);$('len').a
  els.forEach(e=>e.textContent=l?EN[e.dataset.i]:ID[e.dataset.i]);
  $('vals').innerHTML=VALS.map(([k,h,p])=>`<div>${ico(k)}<div><h3>${t(h)}</h3><p class="mut">${t(p)}</p></div></div>`).join('');
  $('srv').innerHTML=SRV.map(([k,h])=>`<div class="gl">${ico(k)}<h3>${t(h)}</h3></div>`).join('');
- $('prd').innerHTML=PRD.map(([c,im,h,p])=>`<article class="gl"><div class="pic ${c}">${im.map((s,i)=>`<img src="a/${s}.webp" alt="${i?'':t(h)}"${im[1]?' style="max-width:46%"':''}>`).join('')}</div><h3>${t(h).replace('.com','<wbr>.com')}</h3><p>${t(p)}</p></article>`).join('');
+ $('prd').innerHTML=PRD.map(([c,im,h,p,url])=>`<article class="gl${url?' feat':''}"><div class="pic ${c}">${im.map((s,i)=>`<img src="a/${s}.webp" alt="${i?'':t(h)}"${im[1]?' style="max-width:46%"':''}>`).join('')}</div><h3>${t(h).replace('.com','<wbr>.com')}</h3><p>${t(p)}</p>${url?`<a class="btn p" href="${url}">${t(['Lihat Matcha','Explore Matcha'])}<svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>`:''}</article>`).join('');
  tech();chat()};
 $('lid').onclick=()=>{lang(0);put('sip-lang','id')};$('len').onclick=()=>{lang(1);put('sip-lang','en')};
 $('tabs').onclick=e=>{const b=e.target.closest('button');if(!b)return;cat=+b.dataset.c;const x=$('tabs').scrollLeft;tech();$('tabs').scrollLeft=x;$('tabs').children[cat+1].focus({preventScroll:true})};
