@@ -163,6 +163,35 @@ footer{position:relative;margin-top:-92px;padding:0 18px 118px;text-align:center
 </section>
 <footer><b>PT. Selada Indonesia Produktif</b>© 2026 · Bandung, Indonesia</footer>
 
+<style>
+/* Tampilan HP: ringkas. Desktop tidak terpengaruh. */
+@media(max-width:699px){
+html{scroll-padding-top:70px}body{font-size:15px;line-height:1.55}
+section{padding:24px 16px}h1,h2,h3{font-weight:600}
+.orb::before{inset:-40px 0}
+.pill{font-size:20px;font-weight:600;padding:6px 18px 8px;margin-bottom:14px}.lead{font-size:17px;line-height:1.42}.gl{border-radius:18px}
+.btn{min-height:44px;padding:8px 20px;font-size:15px;font-weight:600}
+header{top:8px;left:10px;right:10px;padding:4px 5px 4px 8px;gap:6px}.brand img{width:34px;height:34px}.brand{font-size:13px;gap:8px}.lang button{width:36px;height:36px}#mode{width:40px;height:40px}
+.dock{left:10px;right:10px;border-radius:22px;padding:4px}.dock a{padding:5px 0 4px;border-radius:17px}.dock svg.i{width:21px;height:21px}
+#beranda{min-height:min(86svh,610px);padding:82px 16px 0}.chip{width:92px;margin-bottom:12px}h1{font-size:clamp(35px,10.200vw,46px);font-weight:500;letter-spacing:-.015em}#beranda .lead{font-size:16px;margin:10px auto 16px;max-width:21em}.cta{gap:9px}
+.about{position:relative;gap:0}.about .lead{padding-right:128px;min-height:98px}.about p.mut{font-size:15px}.about p+p{margin-top:10px}.dev{position:absolute;right:0;top:0;width:112px;height:152px}.dev img{height:134px;filter:drop-shadow(0 12px 10px rgba(0,0,0,.4))}.dev::before{width:112px;height:112px}
+.vm{gap:10px;margin-top:16px}.vm>div{padding:14px 16px}.vm h3{font-size:18px;margin-bottom:4px}.vm p{font-size:15px}
+.vals{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;background:none;border:0;box-shadow:none;border-radius:0;margin-inline:-16px;padding:2px 16px 14px;scroll-padding-inline:16px}.vals::-webkit-scrollbar{display:none}
+.vals>div{flex:0 0 236px;scroll-snap-align:start;display:block;position:relative;padding:13px 14px 15px;border-radius:18px;background:linear-gradient(145deg,var(--g1),var(--g2));border:1px solid var(--gb)!important;box-shadow:inset 0 1px 0 var(--gh)}.vals .ic{position:absolute;left:13px;top:13px}.vals h3{font-size:16px;margin:0 0 9px;padding-left:49px;min-height:38px;display:flex;align-items:center}.vals p{font-size:14.5px;line-height:1.45}
+.ic{width:38px;height:38px;border-radius:12px}.ic svg.i{width:20px;height:20px}
+.srv{gap:9px;margin:14px auto}.srv>div{grid-template-columns:34px 1fr;gap:9px;padding:11px 9px;align-items:center;align-content:center}.srv h3{font-family:Montserrat,sans-serif;font-size:clamp(12.5px,3.45vw,13.5px);line-height:1.28;letter-spacing:-.01em}.srv .ic{width:34px;height:34px}.srvt{gap:9px;font-size:15px}
+.prd{gap:9px}.prd article{padding:7px 7px 12px;gap:3px}.pic{height:112px;border-radius:13px;padding:10px}.pic img{border-radius:10px}.prd h3{font-size:15.5px}.prd p{font-size:14px;line-height:1.4}.prd article>.btn{min-height:40px;font-size:14px;margin:5px 3px 0;align-self:end}
+.prd .feat{grid-template-columns:44% 1fr;grid-template-rows:auto 1fr auto;column-gap:10px;padding:8px}.feat .pic{grid-row:1/3;margin:0;align-self:center}.feat h3{font-size:21px;margin-top:4px}.prd .feat p{font-size:14px;line-height:1.42}.prd .feat>.btn{grid-column:1/-1;margin:9px 0 0}
+.tabs{margin-inline:-16px;padding:2px 16px 10px;gap:7px}.tabs button,.chips button{min-height:40px;padding:6px 14px;font-size:14px}
+.tech:not(.one){display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px 4px;padding:14px 8px;border-radius:18px;background:linear-gradient(145deg,var(--g1),var(--g2));border:1px solid var(--gb)}.tech:not(.one)>div,.tech:not(.one) .tk{display:contents}.tech:not(.one) h3,.tech:not(.one) .dup{display:none}
+.tech.one>div{padding:14px 10px}.tech.one h3{font-size:16px;margin:0 4px 10px}.tk{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px 4px}.tk figure{font-size:12.5px}.tk img{width:42px;height:42px;border-radius:12px;margin-bottom:4px;padding:4px}
+.cl{grid-template-columns:repeat(5,minmax(0,1fr));gap:7px}.cl div{border-radius:13px;padding:6px}.cl .q{font-size:12px}
+.team{gap:10px}.team figure{padding-top:12px}.team figure::before{left:14%;right:14%;top:20px}.team img{height:184px}.team figcaption{padding:8px 6px 10px}.team h3{font-size:16px}.team p{font-size:14px;font-weight:600}
+#kontak .lead{margin-bottom:14px!important}.con{gap:10px}.con>div{padding:16px 14px}.con h3{font-size:17px}.chips{gap:7px;margin:10px 0 12px}.msg{padding:10px 13px;margin-bottom:12px;font-size:14.5px;border-radius:14px 14px 14px 4px}
+.con>.adr{padding:4px 12px}.adr a{min-height:52px;padding-block:6px;grid-template-columns:28px 1fr;gap:10px;font-size:15px}.adr small{font-size:13px}.adr svg.i{width:21px;height:21px}
+#wave{height:130px;margin-top:-14px}footer{margin-top:-64px;padding-bottom:88px}footer b{font-size:15.5px}
+}
+</style>
 <script>{
 const $=i=>document.getElementById(i),R=document.documentElement,calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const get=k=>{try{return localStorage.getItem(k)}catch{return null}},put=(k,v)=>{try{localStorage.setItem(k,v)}catch{}};
@@ -209,7 +238,7 @@ let L=0,cat=-1;const pick=new Set([0]);
 const els=[...document.querySelectorAll('[data-i]')],ID={};els.forEach(e=>ID[e.dataset.i]=e.textContent);
 const t=a=>a[L]??a[0];
 const tech=()=>{$('tabs').innerHTML=[['Semua','All'],...TECH.map(x=>x[0])].map((n,i)=>`<button data-c="${i-1}" aria-pressed="${i-1==cat}">${t(n)}</button>`).join('');
- $('tech').className='tech'+(cat<0?'':' one');$('tech').innerHTML=TECH.filter((_,i)=>cat<0||i==cat).map(([n,l,s])=>`<div class="gl" style="--s:${s}"><h3>${t(n)}</h3><div class="tk">${l.split(' ').map(x=>{const[k,v]=x.split(':');return`<figure><img src="a/t-${k}.webp" alt="">${v.replace('_',' ')}</figure>`}).join('')}</div></div>`).join('')};
+ $('tech').className='tech'+(cat<0?'':' one');$('tech').innerHTML=TECH.filter((_,i)=>cat<0||i==cat).map(([n,l,s])=>`<div class="gl" style="--s:${s}"><h3>${t(n)}</h3><div class="tk">${l.split(' ').map(x=>{const[k,v]=x.split(':');return`<figure${n[1]=='Mobile Framework'&&k=='android'?' class="dup"':''}><img src="a/t-${k}.webp" alt="">${v.replace('_',' ')}</figure>`}).join('')}</div></div>`).join('')};
 const chat=()=>{const opt=PRD.map(p=>t(p[2])).concat(t(['Solusi khusus','Custom solution']));$('chips').innerHTML=opt.map((o,i)=>`<button data-k="${i}" aria-pressed="${pick.has(i)}">${o}</button>`).join('');
  const s=[...pick].sort((a,b)=>a-b).map(i=>opt[i]).join(', '),m=L?`Hello PT. Selada Indonesia Produktif, I would like to discuss ${s||'a collaboration'}.`:`Halo PT. Selada Indonesia Produktif, saya ingin berdiskusi tentang ${s||'peluang kolaborasi'}.`;
  $('msg').textContent=m;$('wa').href='https://wa.me/6281224472214?text='+encodeURIComponent(m)};
