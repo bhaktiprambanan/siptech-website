@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="id" data-mode="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Karier · Formulir Pemetaan Skill | PT. Selada Indonesia Produktif</title>
+<meta name="description" content="Bergabung bersama PT. Selada Indonesia Produktif. Isi Formulir Pemetaan Skill: centang kemampuan Anda dan pilih tingkat penguasaannya.">
+<link rel="canonical" href="https://siptech.web.id/karier/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="PT. Selada Indonesia Produktif">
+<meta property="og:title" content="Karier di SIP · Formulir Pemetaan Skill"><meta property="og:description" content="Tumbuh bersama tim yang membangun teknologi untuk koperasi, perbankan, dan UMKM Indonesia.">
+<meta property="og:url" content="https://siptech.web.id/karier/"><meta property="og:image" content="https://siptech.web.id/a/sip.webp">
+<link rel="icon" href="../a/sip.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=MuseoModerno:wght@500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script>try{var m=localStorage.getItem('sip-mode')||(matchMedia('(prefers-color-scheme:light)').matches?'light':'dark');document.documentElement.dataset.mode=m}catch(e){}</script>
+<style>
+:root{color-scheme:dark;--bg:#1a1326;--bg2:#251b35;--ink:#f6f2fb;--mut:#c9bfd9;--acc:#ffd75e;--t1:#ffe67a;--t2:#f7964a;--cy:#38d0e6;--pk:#f29ad8;--g1:rgba(255,255,255,.13);--g2:rgba(255,255,255,.035);--gb:rgba(255,255,255,.17);--gh:rgba(255,255,255,.32);--sh:rgba(0,0,0,.75);--bar:rgba(30,21,44,.66);--btn:#ffd75e;--btni:#21142f;--o1:rgba(56,208,230,.20);--o2:rgba(226,110,190,.18);--city:url(../a/city-dark.webp);--in:rgba(255,255,255,.06);--on:rgba(255,215,94,.09);--err:#ffb4ab;--errbg:rgba(255,120,110,.12)}
+:root[data-mode=light]{color-scheme:light;--bg:#f3f3f7;--bg2:#e7e8f5;--ink:#14122e;--mut:#4b4967;--acc:#2f2bbd;--t1:#0d0b28;--t2:#332dd0;--cy:#0a7f98;--pk:#a33c88;--g1:rgba(255,255,255,.92);--g2:rgba(255,255,255,.45);--gb:rgba(76,72,190,.20);--gh:#fff;--sh:rgba(48,42,140,.38);--bar:rgba(255,255,255,.72);--btn:#2f2bbd;--btni:#fff;--o1:rgba(90,205,230,.34);--o2:rgba(238,160,215,.30);--city:url(../a/city-light.webp);--in:#fff;--on:rgba(47,43,189,.05);--err:#b3261e;--errbg:#fdeceb}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Montserrat,system-ui,sans-serif;overflow-x:clip;transition:background .3s,color .3s}
+h1,h2,h3{font-family:MuseoModerno,Montserrat,sans-serif;line-height:1.12;margin:0;text-wrap:balance}p{margin:0}a{color:inherit}img{display:block;max-width:100%}
+button{font:inherit;color:inherit;cursor:pointer}:focus-visible{outline:3px solid var(--cy);outline-offset:3px}
+svg.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.blur{background:var(--bar);-webkit-backdrop-filter:blur(18px) saturate(1.5);backdrop-filter:blur(18px) saturate(1.5);border:1px solid var(--gb);box-shadow:inset 0 1px 0 var(--gh),0 16px 34px -20px var(--sh)}
+.gl{background:linear-gradient(145deg,var(--g1),var(--g2));border:1px solid var(--gb);border-radius:24px;box-shadow:inset 0 1px 0 var(--gh),0 22px 40px -26px var(--sh)}
+header{position:fixed;z-index:20;top:10px;left:max(12px,calc(50vw - 600px));right:max(12px,calc(50vw - 600px));display:flex;align-items:center;gap:8px;padding:6px 8px 6px 10px;border-radius:99px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:600 14px/1.15 MuseoModerno,sans-serif;margin-right:auto}.brand img{width:40px;height:40px;flex:none}
+.back{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 16px;border-radius:99px;border:1px solid var(--gb);text-decoration:none;font-weight:600;font-size:14px}
+#mode{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:none;border:1px solid var(--gb)}
+[data-mode=dark] .moon,[data-mode=light] .sun{display:none}
+.hero{position:relative;isolation:isolate;overflow:hidden;text-align:center;padding:clamp(110px,16vh,150px) max(5vw,18px) 34px}
+.hero::before{content:"";position:absolute;inset:0;z-index:-2;background:linear-gradient(180deg,var(--bg) 8%,transparent 50%,var(--bg) 96%),var(--city) 50% 100%/cover no-repeat;opacity:.55}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(50% 60% at 10% 30%,var(--o1),transparent),radial-gradient(50% 60% at 90% 60%,var(--o2),transparent)}
+.pill{display:inline-block;padding:8px 22px 10px;border-radius:99px;font:700 clamp(16px,4vw,19px) MuseoModerno,sans-serif;background:linear-gradient(180deg,var(--g1),var(--g2) 55%,var(--g1));border:1px solid var(--gb);box-shadow:inset 0 2px 1px var(--gh),0 20px 30px -20px var(--sh)}
+.pill span,.grad{background:linear-gradient(90deg,var(--t1),var(--t2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero h1{font-size:clamp(38px,9vw,70px);font-weight:500;letter-spacing:-.02em;margin:18px auto 14px;max-width:12em}
+.hero .lead{max-width:36em;margin:0 auto;font-size:clamp(16px,4vw,19px);font-weight:500;color:var(--mut);text-shadow:0 0 12px var(--bg)}
+.facts{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:22px}.facts span{display:inline-flex;align-items:center;gap:7px;padding:7px 14px;border-radius:99px;font-size:13.5px;font-weight:600;background:var(--bar);border:1px solid var(--gb)}.facts svg.i{width:17px;height:17px;color:var(--acc)}
+main{max-width:920px;margin:0 auto;padding:0 max(4vw,16px) 140px}
+.card{padding:24px;margin-top:16px;position:relative}
+.card h2{font-size:clamp(19px,4.6vw,23px);font-weight:600;display:flex;align-items:center;gap:12px;margin-bottom:6px}
+.num{flex:none;display:inline-grid;place-items:center;width:36px;height:36px;border-radius:12px;font:700 15px MuseoModerno,sans-serif;color:var(--btni);background:var(--btn);box-shadow:inset 0 1px 0 rgba(255,255,255,.45)}
+.sub{margin:0 0 16px;color:var(--mut);font-size:14px}
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+label.f{display:block;font-size:13.5px;font-weight:600;margin-bottom:6px}label.f em{color:var(--pk);font-style:normal}
+input[type=text],input[type=email],input[type=tel],textarea{width:100%;font:inherit;font-size:15px;color:var(--ink);background:var(--in);border:1px solid var(--gb);border-radius:14px;padding:12px 14px;outline:none;transition:border-color .15s,box-shadow .15s}
+input::placeholder,textarea::placeholder{color:var(--mut);opacity:.75}textarea{min-height:88px;resize:vertical}
+input:focus,textarea:focus{border-color:var(--cy);box-shadow:0 0 0 4px var(--o1)}
+.mt{margin-top:14px}
+.legend{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}.legend div{padding:11px;border-radius:16px;background:var(--in);border:1px solid var(--gb);font-size:12.5px;color:var(--mut);line-height:1.4}.legend b{display:flex;align-items:center;gap:6px;font-size:13.5px;color:var(--ink);margin-bottom:3px}.legend i{font-style:normal;display:inline-grid;place-items:center;width:22px;height:22px;border-radius:7px;background:var(--btn);color:var(--btni);font-size:12px}
+.chead{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}.chead h2{margin:0}
+.count{flex:none;font-size:12.5px;font-weight:700;color:var(--acc);padding:5px 11px;border-radius:99px;border:1px solid var(--gb);background:var(--in)}
+.skills{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;align-items:start}
+.sk{border:1px solid var(--gb);border-radius:16px;background:var(--in);transition:border-color .15s,background .15s}.sk.on{border-color:var(--acc);background:var(--on)}
+.sk>label{display:flex;align-items:center;gap:12px;padding:11px 14px;min-height:48px;cursor:pointer}
+.sk input[type=checkbox]{appearance:none;-webkit-appearance:none;flex:none;width:22px;height:22px;margin:0;border-radius:7px;border:2px solid var(--mut);background:transparent;display:grid;place-items:center;cursor:pointer}
+.sk input[type=checkbox]:checked{background:var(--btn);border-color:var(--btn)}
+.sk input[type=checkbox]:checked::after{content:"";width:6px;height:11px;border:solid var(--btni);border-width:0 2.5px 2.5px 0;transform:rotate(45deg) translate(-1px,-1px)}
+.sk .nm{font-size:14.5px;line-height:1.35}
+.lv{display:none;padding:0 12px 12px 48px}.sk.on .lv{display:block}.lv .q{font-size:12px;color:var(--mut);margin-bottom:6px}
+.pills{display:flex;flex-wrap:wrap;gap:5px}.pills label{position:relative}.pills input{position:absolute;opacity:0;width:1px;height:1px}
+.pills span{display:inline-flex;align-items:center;gap:5px;min-height:34px;padding:5px 10px;border-radius:99px;border:1px solid var(--gb);background:var(--bar);font-size:12px;font-weight:600;color:var(--mut);cursor:pointer;user-select:none}.pills span b{color:var(--ink)}
+.pills input:checked+span{background:var(--btn);border-color:var(--btn);color:var(--btni)}.pills input:checked+span b{color:var(--btni)}.pills input:focus-visible+span{outline:3px solid var(--cy);outline-offset:2px}
+.pot{grid-template-columns:1fr}
+.consent{display:flex;gap:12px;align-items:flex-start;font-size:14px;color:var(--mut);cursor:pointer}.consent input{flex:none;margin-top:2px;width:20px;height:20px;accent-color:var(--acc)}
+.msg{display:none;margin-top:14px;padding:12px 14px;border-radius:14px;font-size:14px;font-weight:500;color:var(--err);background:var(--errbg);border:1px solid var(--err)}.msg.show{display:block}
+.bar{position:fixed;z-index:15;left:max(12px,calc(50vw - 460px));right:max(12px,calc(50vw - 460px));bottom:max(10px,env(safe-area-inset-bottom,0px));display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 8px 8px 20px;border-radius:99px}
+.bar .st{font-size:14px;color:var(--mut)}.bar .st b{font:700 18px MuseoModerno,sans-serif;color:var(--acc)}
+.btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:10px 26px;border-radius:99px;font-weight:700;text-decoration:none;border:1px solid transparent;background:var(--btn);color:var(--btni);box-shadow:inset 0 1px 0 rgba(255,255,255,.5);transition:transform .3s cubic-bezier(.2,.75,.25,1)}
+.btn:active{transform:scale(.96)}.btn[disabled]{opacity:.6;cursor:wait}
+.btn::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 38%,rgba(255,255,255,.55) 50%,transparent 62%);transform:translateX(-101%);animation:kil 5.5s 2s ease-in-out infinite}@keyframes kil{22%,100%{transform:translateX(101%)}}
+.done{display:none;text-align:center;padding:40px 24px 44px;margin-top:16px}.done .ic{width:84px;height:84px;margin:0 auto 18px;border-radius:26px;display:grid;place-items:center;background:var(--btn);color:var(--btni);box-shadow:0 20px 40px -18px var(--sh)}.done .ic svg{width:42px;height:42px;stroke-width:2.6}
+.done h2{font-size:clamp(28px,7vw,38px);font-weight:500;margin-bottom:10px}.done p{color:var(--mut);max-width:32em;margin:0 auto 22px}
+footer{text-align:center;font-size:13.5px;color:var(--mut);padding:10px 18px 110px}footer b{display:block;font:600 16px MuseoModerno,sans-serif;color:var(--ink)}
+@media(max-width:760px){.skills{grid-template-columns:1fr}.legend{grid-template-columns:1fr 1fr}.legend div:last-child{grid-column:1/-1}}
+@media(max-width:640px){.g2,.g3{grid-template-columns:1fr}.card{padding:16px 14px;border-radius:18px}.gl{border-radius:18px}.num{width:32px;height:32px;border-radius:10px;font-size:14px}
+ header{top:8px;left:10px;right:10px;padding:4px 5px 4px 8px;gap:6px}.brand img{width:34px;height:34px}.brand{font-size:12.5px;gap:8px}.back{min-height:38px;padding:0 12px;font-size:13px}#mode{width:38px;height:38px}
+ .hero{padding:96px 16px 24px}.hero h1{font-size:clamp(34px,10vw,44px);margin:14px auto 10px}.facts span{font-size:12.5px;padding:6px 11px}
+ .bar{left:10px;right:10px;padding:6px 6px 6px 16px}.bar .st{font-size:13px}.btn{min-height:44px;padding:8px 20px;font-size:15px}}
+@media(max-width:380px){.brand span,.back span{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="blur">
+  <a class="brand" href="../"><img src="../a/sip.webp" alt="Logo SIP"><span>PT. Selada<br>Indonesia Produktif</span></a>
+  <a class="back" href="../#karier"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg><span>Beranda</span></a>
+  <button id="mode" aria-label="Ganti mode gelap atau terang"><svg class="i sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg><svg class="i moon" viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5z"/></svg></button>
+</header>
+
+<section class="hero">
+  <span class="pill"><span>Karier di SIP</span></span>
+  <h1>Formulir Pemetaan <span class="grad">Skill</span></h1>
+  <p class="lead">Bantu kami mengenal kemampuanmu, baik teknis, interpersonal, maupun keahlian khusus yang bisa dikembangkan. Centang kemampuan yang kamu kuasai, lalu pilih tingkat penguasaannya.</p>
+  <div class="facts">
+    <span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg>11 bidang keahlian</span>
+    <span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>Sekitar 5–7 menit</span>
+    <span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18h3v-4H4zM10.5 18h3V9h-3zM17 18h3V5h-3z"/></svg>Level 1–5</span>
+  </div>
+</section>
+
+<main>
+  <form id="f" novalidate>
+    <div class="card gl">
+      <h2><span class="num">A</span>Data Diri</h2>
+      <p class="sub">Kolom bertanda <em style="color:var(--pk);font-style:normal">*</em> wajib diisi.</p>
+      <div class="g2">
+        <div><label class="f" for="nama">Nama lengkap <em>*</em></label><input type="text" id="nama" autocomplete="name"></div>
+        <div><label class="f" for="posisi">Posisi yang dilamar <em>*</em></label><input type="text" id="posisi"></div>
+        <div><label class="f" for="wa">No. WhatsApp <em>*</em></label><input type="tel" id="wa" autocomplete="tel" inputmode="tel" placeholder="08xxxxxxxxxx"></div>
+        <div><label class="f" for="email">Email</label><input type="email" id="email" autocomplete="email" placeholder="nama@email.com"></div>
+      </div>
+      <div class="mt"><label class="f" for="pengalaman">Pengalaman kerja</label><textarea id="pengalaman" placeholder="Contoh: Admin kantor di PT ABC (2021–2024), freelance desain grafis (2 tahun)"></textarea></div>
+    </div>
+
+    <div class="card gl">
+      <h2><span class="num">i</span>Cara Mengisi</h2>
+      <p class="sub">Centang semua kemampuan yang kamu miliki atau pernah kerjakan. Setelah dicentang, pilih tingkat penguasaannya.</p>
+      <div class="legend">
+        <div><b><i>1</i>Pemula</b>Baru mengenal, masih perlu bimbingan</div>
+        <div><b><i>2</i>Dasar</b>Bisa mengerjakan tugas sederhana</div>
+        <div><b><i>3</i>Menengah</b>Bisa bekerja mandiri</div>
+        <div><b><i>4</i>Mahir</b>Menguasai dan mampu menyelesaikan masalah</div>
+        <div><b><i>5</i>Ahli</b>Bisa menjadi mentor atau trainer</div>
+      </div>
+    </div>
+
+    <div id="cats"></div>
+
+    <div class="card gl">
+      <h2><span class="num">13</span>Potensi Diri</h2>
+      <p class="sub">Centang pernyataan yang sesuai dengan dirimu.</p>
+      <div class="skills pot" id="potensi"></div>
+    </div>
+
+    <div class="card gl">
+      <h2><span class="num">14</span>Skill Unggulan</h2>
+      <p class="sub">Ceritakan kekuatan utama dan minatmu.</p>
+      <label class="f" for="top1">A. Tiga keahlian terbaik yang paling kamu kuasai <em>*</em></label>
+      <div class="g3">
+        <input type="text" id="top1" aria-label="Keahlian terbaik 1" placeholder="1.">
+        <input type="text" id="top2" aria-label="Keahlian terbaik 2" placeholder="2.">
+        <input type="text" id="top3" aria-label="Keahlian terbaik 3" placeholder="3.">
+      </div>
+      <div class="mt"><label class="f" for="software">B. Software atau aplikasi yang paling kamu kuasai</label><input type="text" id="software"></div>
+      <div class="mt"><label class="f" for="portofolio">C. Portofolio atau hasil pekerjaan yang dapat ditunjukkan</label><textarea id="portofolio" placeholder="Tempel link portofolio (Google Drive, Behance, GitHub, Instagram, dll.) atau jelaskan singkat"></textarea></div>
+      <div class="mt"><label class="f" for="minat">D. Bidang pekerjaan yang paling kamu minati</label><input type="text" id="minat"></div>
+      <div class="mt"><label class="f" for="pengembangan">E. Keahlian yang ingin kamu pelajari atau kembangkan</label><input type="text" id="pengembangan"></div>
+    </div>
+
+    <div class="card gl">
+      <label class="consent"><input type="checkbox" id="setuju"><span>Saya menyatakan data yang saya isi adalah benar dan bersedia data ini digunakan PT. Selada Indonesia Produktif untuk keperluan proses rekrutmen.</span></label>
+      <div class="msg" id="msg" role="alert"></div>
+    </div>
+  </form>
+
+  <div class="done gl" id="done" aria-live="polite">
+    <div class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></div>
+    <h2>Terima kasih!</h2>
+    <p>Formulirmu sudah kami terima. Tim rekrutmen PT. Selada Indonesia Produktif akan meninjau dan menghubungimu melalui WhatsApp atau email untuk tahap selanjutnya.</p>
+    <a class="btn" href="../">Kembali ke beranda</a>
+  </div>
+</main>
+
+<div class="bar blur" id="bar">
+  <div class="st"><b id="total">0</b> skill dicentang</div>
+  <button class="btn" type="submit" form="f" id="kirim">Kirim Formulir</button>
+</div>
+<footer><b>PT. Selada Indonesia Produktif</b>© 2027 · Bandung, Indonesia</footer>
+
+<script>
+// URL Web App Google Apps Script (diisi setelah deploy). Kosong = form belum aktif.
+var ENDPOINT = '';
+
+var DATA = [
+ ["Administrasi dan Perkantoran",["Mengelola administrasi dan dokumen kantor","Input data dan pengolahan data","Membuat laporan harian/bulanan","Mengelola arsip dan database","Mengelola surat-menyurat","Membuat jadwal dan agenda kegiatan","Mengelola stok barang dan inventaris","Membuat notulen rapat","Mengelola dokumen keuangan sederhana","Mengoperasikan mesin printer, scanner, dan fotokopi"]],
+ ["Komputer dan Teknologi Informasi",["Microsoft Word","Microsoft Excel","Microsoft PowerPoint","Google Docs, Sheets, dan Slides","Email dan pengelolaan kalender digital","Mengelola file dan cloud storage","Instalasi software dan troubleshooting komputer","Mengelola jaringan komputer dan internet","Mengelola website","Programming / coding","Database management","AI tools (ChatGPT, Gemini, dan sejenisnya)","Mengoperasikan sistem ERP / POS / CRM","Cybersecurity dan keamanan data"]],
+ ["Desain Grafis dan Kreatif",["Desain menggunakan Canva","Adobe Photoshop","Adobe Illustrator","CorelDRAW","Figma / UI UX Design","Membuat logo dan identitas merek","Desain poster, flyer, dan banner","Desain konten media sosial","Editing foto","Editing video","Motion graphic / animasi","Fotografi dan videografi","Membuat presentasi profesional"]],
+ ["Digital Marketing dan Media Sosial",["Mengelola Instagram","Mengelola TikTok","Mengelola Facebook","Mengelola YouTube","Membuat strategi konten","Copywriting dan caption","Content creator","SEO (Search Engine Optimization)","Google Ads","Meta Ads","TikTok Ads","Influencer / KOL management","Analisis insight dan performa media sosial","Email marketing","Mengelola marketplace online"]],
+ ["Penjualan dan Bisnis",["Sales / penjualan langsung","Telemarketing","Customer acquisition","Negosiasi dengan pelanggan","Presentasi produk","Menangani komplain pelanggan","Customer relationship management","Membuat proposal penawaran","Mencari prospek pelanggan","Mengelola transaksi penjualan","Mengelola reseller / distributor","Mengembangkan jaringan bisnis","Business development","Analisis pasar dan kompetitor"]],
+ ["Keuangan dan Akuntansi",["Pembukuan sederhana","Pencatatan kas masuk dan keluar","Membuat laporan keuangan","Mengelola invoice dan kwitansi","Mengelola pembayaran dan penagihan","Rekonsiliasi bank","Mengelola anggaran perusahaan","Perhitungan gaji dan payroll","Perpajakan dasar","Menggunakan software akuntansi"]],
+ ["Operasional dan Teknis Lapangan",["Mengelola kegiatan operasional","Mengelola gudang dan logistik","Pengadaan barang (procurement)","Quality control","Manajemen distribusi","Pengelolaan inventaris","Pengawasan pekerjaan lapangan","Mengoperasikan mesin/peralatan kerja","Pemeliharaan dan perbaikan peralatan","Mengatur pengiriman barang","Mengelola vendor dan supplier"]],
+ ["Sumber Daya Manusia (HRD)",["Rekrutmen karyawan","Seleksi dan wawancara kandidat","Administrasi personalia","Pengelolaan absensi","Pengelolaan payroll","Training dan pengembangan karyawan","Penilaian kinerja karyawan","Penyusunan SOP perusahaan","Pengelolaan hubungan industrial","Manajemen organisasi dan tim"]],
+ ["Komunikasi dan Pelayanan",["Komunikasi verbal yang baik","Komunikasi tertulis","Public speaking","Presentasi di depan umum","Menjadi MC / moderator","Customer service","Menangani keluhan pelanggan","Komunikasi melalui WhatsApp Business","Membangun relasi dan networking","Bahasa Inggris aktif","Bahasa asing lainnya"]],
+ ["Manajemen dan Kepemimpinan",["Memimpin tim","Mengatur pembagian tugas","Membuat perencanaan kerja","Mengelola proyek","Mengambil keputusan","Menyelesaikan konflik","Mengawasi target dan pencapaian","Membuat strategi pengembangan bisnis","Mengelola waktu dan prioritas","Mengkoordinasikan kegiatan organisasi"]],
+ ["Skill Khusus dan Keahlian Lainnya",["Penulisan artikel / jurnal","Penerjemahan bahasa","Riset dan analisis data","Pengolahan statistik","Mengajar / training","Desain interior / arsitektur","Teknik sipil / konstruksi","Elektrikal / mekanikal","Mengemudi kendaraan operasional","Event organizer","Legal / hukum","Pengadaan dan tender","Artificial Intelligence / Automation"]]
+];
+var POTENSI = ["Saya mudah mempelajari hal baru.","Saya mampu bekerja dengan target.","Saya terbiasa bekerja secara mandiri.","Saya mampu bekerja dalam tim.","Saya mampu bekerja di bawah tekanan.","Saya terbiasa menyelesaikan masalah.","Saya memiliki inisiatif tanpa harus selalu diperintah.","Saya mampu beradaptasi dengan lingkungan baru.","Saya bersedia mempelajari bidang pekerjaan di luar keahlian utama.","Saya memiliki pengalaman mengembangkan sistem atau cara kerja yang lebih efisien."];
+var LV = ["Pemula","Dasar","Menengah","Mahir","Ahli"];
+var $ = function(i){return document.getElementById(i)};
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+
+// Mode gelap / terang (tersimpan bersama halaman utama)
+$('mode').onclick=function(){var m=document.documentElement.dataset.mode=='dark'?'light':'dark';document.documentElement.dataset.mode=m;try{localStorage.setItem('sip-mode',m)}catch(e){}};
+
+var html='';
+DATA.forEach(function(c,ci){
+  html+='<div class="card gl"><div class="chead"><h2><span class="num">'+(ci+1)+'</span>'+esc(c[0])+'</h2><span class="count" id="cnt'+ci+'">0 dipilih</span></div><div class="skills">';
+  c[1].forEach(function(s,si){
+    var id='s'+ci+'_'+si;
+    html+='<div class="sk"><label for="'+id+'"><input type="checkbox" id="'+id+'" data-c="'+ci+'" data-s="'+si+'"><span class="nm">'+esc(s)+'</span></label>'+
+      '<div class="lv" role="radiogroup" aria-label="Tingkat penguasaan '+esc(s)+'"><div class="q">Tingkat penguasaan</div><div class="pills">'+
+      LV.map(function(n,i){return '<label><input type="radio" name="lv_'+id+'" value="'+(i+1)+'"><span><b>'+(i+1)+'</b>'+n+'</span></label>'}).join('')+'</div></div></div>';
+  });
+  html+='</div>';
+  if(ci===DATA.length-1) html+='<div class="mt"><label class="f" for="lainnya">Keahlian lainnya</label><input type="text" id="lainnya" placeholder="Tulis keahlian lain yang belum ada di daftar"></div>';
+  html+='</div>';
+});
+$('cats').innerHTML=html;
+$('potensi').innerHTML=POTENSI.map(function(p,i){return '<div class="sk"><label for="p'+i+'"><input type="checkbox" id="p'+i+'" data-p="'+i+'"><span class="nm">'+esc(p)+'</span></label></div>'}).join('');
+
+function refresh(){var t=0;DATA.forEach(function(c,ci){var n=document.querySelectorAll('input[data-c="'+ci+'"]:checked').length;t+=n;$('cnt'+ci).textContent=n+' dipilih'});$('total').textContent=t}
+document.addEventListener('change',function(e){
+  var t=e.target,box=t.closest&&t.closest('.sk');
+  if(t.type==='checkbox'&&box){
+    box.classList.toggle('on',t.checked);
+    if(t.dataset.c!=null&&t.checked&&!box.querySelector('input[type=radio]:checked')){var d=box.querySelectorAll('input[type=radio]')[2];if(d)d.checked=true}
+    refresh();
+  }
+});
+
+function val(id){return ($(id).value||'').trim()}
+function err(m,id){var x=$('msg');x.textContent=m;x.className='msg show';var f=id?$(id):x;f.scrollIntoView({block:'center',behavior:'smooth'});if(id)setTimeout(function(){f.focus({preventScroll:true})},300)}
+var sid=(window.crypto&&crypto.randomUUID)?crypto.randomUUID():String(Date.now())+Math.random().toString(16).slice(2);
+
+$('f').addEventListener('submit',function(e){
+  e.preventDefault();$('msg').className='msg';
+  if(!val('nama'))return err('Mohon isi nama lengkap.','nama');
+  if(!val('posisi'))return err('Mohon isi posisi yang dilamar.','posisi');
+  if(!/^[0-9+\-\s()]{8,20}$/.test(val('wa')))return err('Mohon isi nomor WhatsApp yang valid.','wa');
+  if(val('email')&&!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(val('email')))return err('Format email belum benar.','email');
+  var skills=[];
+  document.querySelectorAll('input[data-c]:checked').forEach(function(cb){
+    var ci=+cb.dataset.c,si=+cb.dataset.s,r=cb.closest('.sk').querySelector('input[type=radio]:checked');
+    skills.push({kategori:DATA[ci][0],skill:DATA[ci][1][si],level:r?+r.value:3});
+  });
+  if(!skills.length&&!val('lainnya'))return err('Mohon centang minimal satu kemampuan yang kamu miliki.','cats');
+  if(!val('top1'))return err('Mohon isi minimal satu keahlian terbaik di bagian 14.','top1');
+  if(!$('setuju').checked)return err('Mohon centang pernyataan persetujuan sebelum mengirim.','setuju');
+  if(!ENDPOINT)return err('Maaf, formulir sedang disiapkan dan belum bisa menerima kiriman. Silakan coba lagi nanti.');
+  var payload={id:sid,sumber:'siptech.web.id/karier',nama:val('nama'),posisi:val('posisi'),wa:val('wa'),email:val('email'),pengalaman:val('pengalaman'),
+    skills:skills,lainnya:val('lainnya'),
+    potensi:[].map.call(document.querySelectorAll('input[data-p]:checked'),function(c){return POTENSI[+c.dataset.p]}),
+    unggulan:[val('top1'),val('top2'),val('top3')].filter(Boolean),
+    software:val('software'),portofolio:val('portofolio'),minat:val('minat'),pengembangan:val('pengembangan')};
+  var b=$('kirim');b.disabled=true;b.textContent='Mengirim…';
+  fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(payload)})
+    .then(function(r){return r.json()})
+    .then(function(j){
+      if(!j||!j.ok)throw new Error(j&&j.error||'gagal');
+      $('f').style.display='none';$('bar').style.display='none';$('done').style.display='block';window.scrollTo({top:$('done').offsetTop-110});
+    })
+    .catch(function(x){b.disabled=false;b.textContent='Kirim Formulir';err('Maaf, formulir gagal terkirim. Periksa koneksi internet lalu coba lagi.')});
+});
+</script>
+</body>
+</html>
